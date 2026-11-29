@@ -5713,6 +5713,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-11-29",
+      icon: "folder",
+      prefix: "2026-11-29/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-今日导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-任务框架影响 Claude Code 行为",
+          link: "01-task-framing-claude-code",
+        },
+        {
+          text: "02-Convex Skill 隐私外传风波",
+          link: "02-convex-skill-privacy-exfiltration",
+        },
+        {
+          text: "03-100x 形式化验证代码 Skill",
+          link: "03-100x-engineer-skill",
+        },
+        {
+          text: "04-Agent 沙箱桌面集群工具",
+          link: "04-agent-desktop-fleet",
+        },
+        {
+          text: "05-OS-Omni 跨平台 Agent 基准",
+          link: "05-os-omni-cross-platform-benchmark",
+        },
+        {
+          text: "06-Agent 数据库误操作损害研究",
+          link: "06-agent-db-mistake-damage",
+        },
+        {
+          text: "07-Anthropic 810 亿美元 IPO",
+          link: "07-anthropic-ipo-nasdaq100",
+        },
+        {
+          text: "08-Kimi for Science 发布",
+          link: "08-kimi-for-science",
+        },
+        {
+          text: "09-GGUF 模型投毒 2400 人受害",
+          link: "09-gguf-malware-huggingface",
+        },
+        {
+          text: "10-书生大模型揪出密码缺陷",
+          link: "10-internlm-crypto-flaws",
+        },
+        {
+          text: "11-WLFI 暴跌 USD1 现脱锚迹象",
+          link: "11-wlfi-usd1-depeg",
+        },
+        {
+          text: "12-日本 FSA 拟收紧 DeFi 监管",
+          link: "12-japan-fsa-custody-defi",
+        },
+        {
+          text: "13-Vitalik 力挺 EIP-8037",
+          link: "13-vitalik-eip-8037",
+        },
+        {
+          text: "14-Stacks BTC L1 质押吸 1740 枚",
+          link: "14-stacks-btc-l1-institutional-yield",
+        },
+        {
+          text: "15-Bybit 拒发 14 亿美元黑客报告",
+          link: "15-bybit-hack-report",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
