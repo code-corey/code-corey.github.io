@@ -5785,6 +5785,74 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-11-30",
+      icon: "folder",
+      prefix: "2026-11-30/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-今日导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-Antigravity 代理 4 倍配额",
+          link: "01-antigravity-acp-quota",
+        },
+        {
+          text: "02-Heretic 作者告别开源圈",
+          link: "02-heretic-farewell",
+        },
+        {
+          text: "03-Captae：带 MCP 本地媒体库",
+          link: "03-captae-media-mcp",
+        },
+        {
+          text: "04-antialgorithm 反趋同",
+          link: "04-antialgorithm-skill",
+        },
+        {
+          text: "05-TrojanMaxxing VLM 后门攻击",
+          link: "05-trojanmaxxing-vlm-backdoors",
+        },
+        {
+          text: "06-PocketBase 迁离 GitHub",
+          link: "06-pocketbase-off-github",
+        },
+        {
+          text: "07-9.74 亿美元芯片走私链",
+          link: "07-nvidia-chips-china",
+        },
+        {
+          text: "08-决策模型对华偏见实测",
+          link: "08-decision-model-china-bias",
+        },
+        {
+          text: "09-房东 AI 建议致租客被驱逐",
+          link: "09-landlord-ai-eviction",
+        },
+        {
+          text: "10-MIT 研讨会解读 Anthropic 结果",
+          link: "10-mit-anthropic-cryptanalysis",
+        },
+        {
+          text: "11-密码学事件评审组成立",
+          link: "11-cirg-founded",
+        },
+        {
+          text: "12-Linux 内核编译进 WASM",
+          link: "12-unkernel-wasm",
+        },
+        {
+          text: "13-Pippin 跨设备 Agent 消息",
+          link: "13-pippin-agent-messaging",
+        },
+        {
+          text: "14-Telegram 警告零点击攻击",
+          link: "14-telegram-mass-hacks",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
