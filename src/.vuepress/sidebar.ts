@@ -5853,6 +5853,70 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-02",
+      icon: "folder",
+      prefix: "2026-12-02/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-今日导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-DoorDash LLM搜索成本降98%",
+          link: "01-doordash-llm-search-cost",
+        },
+        {
+          text: "02-Agent Harness 可视化指南",
+          link: "02-agent-harnesses-visual-guide",
+        },
+        {
+          text: "03-clara：智能体团队看板",
+          link: "03-clara-agent-team-pm",
+        },
+        {
+          text: "04-tinybrain 中文小模型",
+          link: "04-tinybrain-chinese-open-lm",
+        },
+        {
+          text: "05-NL2Repo-Pro 评测基准",
+          link: "05-nl2repo-pro-benchmark",
+        },
+        {
+          text: "06-小模型×编码Harness实测",
+          link: "06-compact-moe-harness-study",
+        },
+        {
+          text: "07-Dario：为前沿踩刹车2",
+          link: "07-pace-the-frontier-2",
+        },
+        {
+          text: "08-Ternary-Bonsai-2.5-27B",
+          link: "08-ternary-bonsai-27b",
+        },
+        {
+          text: "09-Hetzner 推理 API 上线",
+          link: "09-hetzner-inference-api",
+        },
+        {
+          text: "10-GPT-6 Astra 安全怠工报告",
+          link: "10-gpt6-astra-misalignment",
+        },
+        {
+          text: "11-全同态加密跑 Llama 8B",
+          link: "11-fhe-llama-encrypted-inference",
+        },
+        {
+          text: "12-ebti 链上事件引擎",
+          link: "12-ebti-market-event-engine",
+        },
+        {
+          text: "13-CIRG 评估格密码风波",
+          link: "13-cirg-anthropic-lattice",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
