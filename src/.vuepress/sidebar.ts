@@ -5917,6 +5917,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-03",
+      icon: "folder",
+      prefix: "2026-12-03/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-今日导读 2026-12-03",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-Claude缓存5分钟 vs GPT 30分钟",
+          link: "01-prompt-cache-cost",
+        },
+        {
+          text: "02-苦涩教训吞噬AI工厂",
+          link: "02-bitter-lesson-ai-factory",
+        },
+        {
+          text: "03-forma：Rust版无头Blender",
+          link: "03-forma-headless-blender",
+        },
+        {
+          text: "04-unprompted反AI味设计引擎",
+          link: "04-unprompted-anti-slop",
+        },
+        {
+          text: "05-视觉上下文强化学习VIMC",
+          link: "05-visual-incontext-rl",
+        },
+        {
+          text: "06-群体进化：Agent科学发现",
+          link: "06-agentic-group-evolution",
+        },
+        {
+          text: "07-Gemini 4 Live 发布",
+          link: "07-gemini-4-live",
+        },
+        {
+          text: "08-AWS首次支持Claude本地部署",
+          link: "08-aws-claude-onprem",
+        },
+        {
+          text: "09-Cryptopocalypse冷思考",
+          link: "09-cryptopocalypse",
+        },
+        {
+          text: "10-九部门AI+城市治理行动",
+          link: "10-ai-city-governance",
+        },
+        {
+          text: "11-NSA：立即迁移后量子密码",
+          link: "11-nsa-post-quantum",
+        },
+        {
+          text: "12-EBA：欧盟稳定币空转",
+          link: "12-eba-stablecoin-mica",
+        },
+        {
+          text: "13-比特币算力遭BGP劫持",
+          link: "13-bitcoin-bgp-hijack",
+        },
+        {
+          text: "14-Stacks不托管BTC质押",
+          link: "14-stacks-sbtc-staking",
+        },
+        {
+          text: "15-稳定币支付量增45%",
+          link: "15-stablecoin-payment-growth",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
