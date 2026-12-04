@@ -5989,6 +5989,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-04",
+      icon: "folder",
+      prefix: "2026-12-04/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-今日导读 12-04",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-Agent框架需要eBPF",
+          link: "01-agent-harnesses-ebpf",
+        },
+        {
+          text: "02-Truss面向Agent的语言",
+          link: "02-truss-agent-language",
+        },
+        {
+          text: "03-basinkv显存KV缓存",
+          link: "03-basinkv-kv-cache",
+        },
+        {
+          text: "04-ratchet技能类型检查",
+          link: "04-ratchet-skill-typecheck",
+        },
+        {
+          text: "05-EmbodiVerse具身基准",
+          link: "05-embodiverse-benchmark",
+        },
+        {
+          text: "06-WeGen2像素空间多模态",
+          link: "06-wegen2-pixel-space",
+        },
+        {
+          text: "07-Prelude9B欧洲模型",
+          link: "07-prelude-9b-european-model",
+        },
+        {
+          text: "08-Amazon Ergo模型",
+          link: "08-amazon-ergo",
+        },
+        {
+          text: "09-AI攻击链推演",
+          link: "09-ai-enabled-attack-killchain",
+        },
+        {
+          text: "10-MiniMax-M4发布",
+          link: "10-minimax-m4",
+        },
+        {
+          text: "11-后量子密码迁移声明",
+          link: "11-post-quantum-crypto-statement",
+        },
+        {
+          text: "12-Werracle链上预言机",
+          link: "12-werracle-evm-oracle",
+        },
+        {
+          text: "13-Argus协议v4路由",
+          link: "13-argus-protocol-uniswap-v4",
+        },
+        {
+          text: "14-sol2lean形式化验证",
+          link: "14-sol2lean-formal-verification",
+        },
+        {
+          text: "15-quanta后量子钱包",
+          link: "15-quanta-pq-wallet",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
