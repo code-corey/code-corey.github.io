@@ -6061,6 +6061,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-05",
+      icon: "folder",
+      prefix: "2026-12-05/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-今日导读 12-05",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-GCP告警迟到致$76K账单",
+          link: "01-gcp-billing-alert",
+        },
+        {
+          text: "02-AI编程光谱与团队规范",
+          link: "02-coding-vibe-spectrum",
+        },
+        {
+          text: "03-Nexus本地Agent运行时",
+          link: "03-nexus-agent-runtime",
+        },
+        {
+          text: "04-Anvil-RT边缘VLA推理",
+          link: "04-anvil-rt-vla-runtime",
+        },
+        {
+          text: "05-TMin奖励劫持研究",
+          link: "05-tmin-reward-hacking",
+        },
+        {
+          text: "06-代码读取长视频记忆",
+          link: "06-pmm-long-video-memory",
+        },
+        {
+          text: "07-Qwen4-35B-A3B发布",
+          link: "07-qwen4-35b-a3b",
+        },
+        {
+          text: "08-OpenAI营收失速冲击波",
+          link: "08-openai-revenue-miss",
+        },
+        {
+          text: "09-Claude越狱回归测试",
+          link: "09-claude-jailbreak",
+        },
+        {
+          text: "10-央行AI金融应用表态",
+          link: "10-pboc-ai-finance",
+        },
+        {
+          text: "11-AI再发现ECC攻击",
+          link: "11-ai-ecc-attack",
+        },
+        {
+          text: "12-Schneier证实P-256被破",
+          link: "12-schneier-p256",
+        },
+        {
+          text: "13-稳定币美债脱钩分析",
+          link: "13-stablecoin-treasury",
+        },
+        {
+          text: "14-SSH/PGP密钥迁移实操",
+          link: "14-pqc-key-migration",
+        },
+        {
+          text: "15-Zcash加速抗量子升级",
+          link: "15-zcash-quantum-upgrade",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
