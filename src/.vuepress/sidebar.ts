@@ -6133,6 +6133,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-06",
+      icon: "folder",
+      prefix: "2026-12-06/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-2026-12-06 导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-Mistral Vibe 编程智能体",
+          link: "01-mistral-vibe-coding-agent",
+        },
+        {
+          text: "02-OpenAI mcpfs 工具集",
+          link: "02-openai-mcpfs",
+        },
+        {
+          text: "03-从零手写 GPT 中文教程",
+          link: "03-how-to-train-your-gpt-zh",
+        },
+        {
+          text: "04-Anvil-rt VLA 运行时",
+          link: "04-anvil-rt-vla-runtime",
+        },
+        {
+          text: "05-TMin 奖励作弊研究",
+          link: "05-tmin-reward-hacking",
+        },
+        {
+          text: "06-长视频程序化记忆",
+          link: "06-programmatic-multimodal-memory",
+        },
+        {
+          text: "07-MiniMax M4 基准",
+          link: "07-minimax-m4-benchmarks",
+        },
+        {
+          text: "08-Qwen4-35B-A3B 发布",
+          link: "08-qwen4-35b-a3b-release",
+        },
+        {
+          text: "09-AI 实验室密码学声明",
+          link: "09-ai-labs-cryptography-statement",
+        },
+        {
+          text: "10-国产 AI 芯片互联",
+          link: "10-china-ai-chip-interconnect",
+        },
+        {
+          text: "11-比特币单月腰斩",
+          link: "11-bitcoin-ai-encryption-crash",
+        },
+        {
+          text: "12-币安量子风险基金",
+          link: "12-binance-quantum-fund",
+        },
+        {
+          text: "13-比特币抗量子软分叉",
+          link: "13-bitcoin-core-pq-softfork",
+        },
+        {
+          text: "14-Rust 后量子密码库",
+          link: "14-post-quantum-cryptography-rs",
+        },
+        {
+          text: "15-抗量子比特币交易",
+          link: "15-yale-nyu-pqc-bitcoin-tx",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
