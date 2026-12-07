@@ -6205,6 +6205,82 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-07",
+      icon: "folder",
+      prefix: "2026-12-07/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-导读 2026-12-07",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-Agent 记忆苦涩教训",
+          link: "01-agent-memory-bitter-lesson",
+        },
+        {
+          text: "02-腾讯开源模型×数学研究",
+          link: "02-tencent-hymath-open-source-math",
+        },
+        {
+          text: "03-Gemini API 中途系统指令",
+          link: "03-gemini-api-mid-conversation-system",
+        },
+        {
+          text: "04-Game-Anything 学习游戏平台",
+          link: "04-game-anything-learning-games",
+        },
+        {
+          text: "05-ajia-harness 多Agent治理",
+          link: "05-ajia-harness-agent-governance",
+        },
+        {
+          text: "06-FLUNG 8B 语言流模型",
+          link: "06-flung8b-language-flow-model",
+        },
+        {
+          text: "07-LiteCa 扩散推理省显存",
+          link: "07-liteca-diffusion-caching",
+        },
+        {
+          text: "08-Qwen4-35B-A3B 开源",
+          link: "08-qwen4-35b-a3b-release",
+        },
+        {
+          text: "09-Anthropic 安全推迟新Claude",
+          link: "09-anthropic-delays-claude",
+        },
+        {
+          text: "10-MMM-Bench 真实商业评测",
+          link: "10-mmm-bench-real-world-agent-eval",
+        },
+        {
+          text: "11-摩尔线程两万卡集群",
+          link: "11-moore-threads-20k-gpu-cluster",
+        },
+        {
+          text: "12-OpenAI/Anthropic密码学声明",
+          link: "12-openai-anthropic-crypto-statement",
+        },
+        {
+          text: "13-Vitalik谈以太坊密码安全",
+          link: "13-vitalik-ethereum-crypto-safety",
+        },
+        {
+          text: "14-PQSB 抗量子比特币",
+          link: "14-pqsb-quantum-safe-bitcoin",
+        },
+        {
+          text: "15-sqlana 后量子Solana",
+          link: "15-sqlana-postquantum-solana",
+        },
+        {
+          text: "16-OpenSSH默认密钥改ECDSA",
+          link: "16-openssh-default-key-ecdsa",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
