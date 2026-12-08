@@ -6281,6 +6281,74 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-08",
+      icon: "folder",
+      prefix: "2026-12-08/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-导读 2026-12-08",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-LLM UI坏味道清单",
+          link: "01-llm-ui-smells",
+        },
+        {
+          text: "02-Opus5.5静默改指令",
+          link: "02-opus55-silent-instruction-overrides",
+        },
+        {
+          text: "03-Sculta纯Rust无头Blender",
+          link: "03-sculta-rust-headless-blender",
+        },
+        {
+          text: "04-Dictator开源Win Agent",
+          link: "04-dictator-win-hermes-agent",
+        },
+        {
+          text: "05-VLM能力如何迁移到VLA",
+          link: "05-what-transfers-to-action-vlm-vla",
+        },
+        {
+          text: "06-Agent记忆异步投毒",
+          link: "06-asynchronous-agentic-poisoning",
+        },
+        {
+          text: "07-MAI Transcribe 2.5",
+          link: "07-mai-transcribe-25",
+        },
+        {
+          text: "08-百度Unlimited-SVG",
+          link: "08-baidu-unlimited-svg",
+        },
+        {
+          text: "09-Linux TCP端口劫持",
+          link: "09-linux-tcp-port-hijack",
+        },
+        {
+          text: "10-DoorDash泄露通知争议",
+          link: "10-doordash-274m-breach-notification",
+        },
+        {
+          text: "11-NSA拟限AI密码研究",
+          link: "11-nsa-ai-crypto-restrictions",
+        },
+        {
+          text: "12-Intel超线程缺陷不修复",
+          link: "12-intel-hyperthreading-flaw",
+        },
+        {
+          text: "13-Vitalik谈AI数学发现",
+          link: "13-vitalik-what-ai-math-is-like",
+        },
+        {
+          text: "14-苏黎世律所窗户密码",
+          link: "14-zurich-law-firm-cryptogram",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
