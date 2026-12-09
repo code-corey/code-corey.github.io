@@ -6349,6 +6349,74 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-09",
+      icon: "folder",
+      prefix: "2026-12-09/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-2026-12-09 导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-Copilot Fusion 编码Agent",
+          link: "01-copilot-fusion",
+        },
+        {
+          text: "02-本地LLM开发时代来了",
+          link: "02-local-llm-development",
+        },
+        {
+          text: "03-NVlabs 仓库压缩Nanolize",
+          link: "03-nanolize",
+        },
+        {
+          text: "04-pawn 小模型纯出招",
+          link: "04-pawn-chess-transformer",
+        },
+        {
+          text: "05-MiniMax-M4开源MoE",
+          link: "05-minimax-m4",
+        },
+        {
+          text: "06-DejaVuBench记忆评测",
+          link: "06-dejavubench",
+        },
+        {
+          text: "07-Nano Banana 3发布",
+          link: "07-nano-banana-3",
+        },
+        {
+          text: "08-OpenRouter AI报告",
+          link: "08-state-of-ai-2026",
+        },
+        {
+          text: "09-HashiCorp CI密钥事件",
+          link: "09-hashicorp-ci-security",
+        },
+        {
+          text: "10-阿里新一代视频模型",
+          link: "10-alibaba-video-model",
+        },
+        {
+          text: "11-美国401k加密新规",
+          link: "11-us-401k-crypto-rule",
+        },
+        {
+          text: "12-Broadridge股票上链",
+          link: "12-broadridge-onchain-stock",
+        },
+        {
+          text: "13-BTC抗量子安全计划",
+          link: "13-bitcoin-quantum-defense",
+        },
+        {
+          text: "14-DApp前端安全监控",
+          link: "14-frontwarden-dapp-security",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
