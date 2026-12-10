@@ -6417,6 +6417,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-10",
+      icon: "folder",
+      prefix: "2026-12-10/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-2026-12-10 导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-Knuth 谈 AI 编程",
+          link: "01-knuth-claude-taocp-lecture",
+        },
+        {
+          text: "02-Google Anneal 形式化验证",
+          link: "02-google-anneal-rust-formal-verification",
+        },
+        {
+          text: "03-open-intelligent-ui",
+          link: "03-open-intelligent-ui",
+        },
+        {
+          text: "04-GemBridge MCP 桥接",
+          link: "04-gembridge-remote-mcp",
+        },
+        {
+          text: "05-ECOS 自蒸馏训练",
+          link: "05-ecos-on-policy-self-distillation",
+        },
+        {
+          text: "06-FireAnt 端侧智能体",
+          link: "06-fireant-ondevice-phone-agent",
+        },
+        {
+          text: "07-Qwen4-35B 生态爆发",
+          link: "07-qwen4-35b-a3b-ecosystem",
+        },
+        {
+          text: "08-Gemini minis 企业Agent",
+          link: "08-gemini-minis-enterprise-agent",
+        },
+        {
+          text: "09-Anthropic 密码分析禁令",
+          link: "09-anthropic-cryptanalysis-ban",
+        },
+        {
+          text: "10-信通院12月基准测试",
+          link: "10-caict-llm-benchmark-dec",
+        },
+        {
+          text: "11-法国门罗币法案",
+          link: "11-france-monero-mixer-bill",
+        },
+        {
+          text: "12-GameStop 清仓 BTC",
+          link: "12-gamestop-bitcoin-exit",
+        },
+        {
+          text: "13-以太坊量子升级时间表",
+          link: "13-ethereum-quantum-upgrade-2027",
+        },
+        {
+          text: "14-hyperdrive 编译器",
+          link: "14-hyperdrive-solidity-starknet-lean",
+        },
+        {
+          text: "15-量子攻击 ECC 论文",
+          link: "15-quantum-attacks-ecc-blocktime",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
