@@ -6489,6 +6489,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-11",
+      icon: "folder",
+      prefix: "2026-12-11/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-今日导读 2026-12-11",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-Theta：权重训练新范式",
+          link: "01-theta-weights-foundation-model",
+        },
+        {
+          text: "02-Claude 实战：救活变砖路由器",
+          link: "02-claude-unbrick-wifi",
+        },
+        {
+          text: "03-rust-blender-mcp",
+          link: "03-rust-blender-mcp",
+        },
+        {
+          text: "04-tensorfold-iphone",
+          link: "04-tensorfold-iphone",
+        },
+        {
+          text: "05-抹除指数：遗忘审计新方法",
+          link: "05-erasure-index",
+        },
+        {
+          text: "06-Harness 工程决定成本",
+          link: "06-minimax-harness-engineering",
+        },
+        {
+          text: "07-DeepSeek 拟 2500 亿 IPO",
+          link: "07-deepseek-ipo",
+        },
+        {
+          text: "08-Gemini Transcribe 1",
+          link: "08-gemini-transcribe-1",
+        },
+        {
+          text: "09-GitLab 平台级提示注入",
+          link: "09-gitlab-prompt-injection",
+        },
+        {
+          text: "10-中央经济工作会议三提AI",
+          link: "10-cewc-ai-policy",
+        },
+        {
+          text: "11-区块链过剩与关停潮",
+          link: "11-blockchain-shakeout-2027",
+        },
+        {
+          text: "12-美国加密新规 2027",
+          link: "12-us-crypto-rules-2027",
+        },
+        {
+          text: "13-硬件钱包后量子签名落地",
+          link: "13-ledger-pq-bitcoin-signing",
+        },
+        {
+          text: "14-比特币节点的量子防线",
+          link: "14-lopp-node-sig-rejection",
+        },
+        {
+          text: "15-量子 21 秒破比特币？",
+          link: "15-google-quantum-bitcoin",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
