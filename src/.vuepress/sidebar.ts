@@ -6561,6 +6561,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-12",
+      icon: "folder",
+      prefix: "2026-12-12/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-今日导读 2026-12-12",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-进化策略规模化微调",
+          link: "01-evolution-strategies-llm-finetuning",
+        },
+        {
+          text: "02-Grafana 开放权重模型",
+          link: "02-grafana-open-weight-observability",
+        },
+        {
+          text: "03-Warp 软件工厂规范",
+          link: "03-warp-open-factory-spec",
+        },
+        {
+          text: "04-本地无审查 AI 一键装",
+          link: "04-all-uncensored-ai",
+        },
+        {
+          text: "05-SearchEvo 框架进化",
+          link: "05-searchevo-harness-rsi",
+        },
+        {
+          text: "06-万亿 MoE 本地微调",
+          link: "06-ktransformers-finetune-moe",
+        },
+        {
+          text: "07-GPT-6.3 Astra 发布",
+          link: "07-gpt-6-3-astra",
+        },
+        {
+          text: "08-TRACE Act 立法风暴",
+          link: "08-trace-act-open-weight-bills",
+        },
+        {
+          text: "09-预训练致失调研究",
+          link: "09-pretraining-misalignment",
+        },
+        {
+          text: "10-Qwen-SVG 开源",
+          link: "10-qwen-svg",
+        },
+        {
+          text: "11-FDIC 稳定币新规",
+          link: "11-fdic-stablecoin-rules",
+        },
+        {
+          text: "12-比特币量子攻防",
+          link: "12-bitcoin-quantum-fight",
+        },
+        {
+          text: "13-leanSPHINCS Rust 实现",
+          link: "13-leansphincs-rust",
+        },
+        {
+          text: "14-智能体链上审计",
+          link: "14-agent-audit-anchor",
+        },
+        {
+          text: "15-证明还是 Hack",
+          link: "15-proof-or-hack",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
