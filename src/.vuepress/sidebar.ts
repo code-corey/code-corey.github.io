@@ -6633,6 +6633,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-13",
+      icon: "folder",
+      prefix: "2026-12-13/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-今日导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-Crush v1.0 发布",
+          link: "01-crush-v1-terminal-agent",
+        },
+        {
+          text: "02-Agent 自动搭 K8s 实战",
+          link: "02-agent-kubernetes-buubernetes",
+        },
+        {
+          text: "03-MeshMuse Blender 助手",
+          link: "03-meshmuse-blender-mcp",
+        },
+        {
+          text: "04-GeminiDock MCP 子代理",
+          link: "04-geminidock-mcp-subagent",
+        },
+        {
+          text: "05-3D Coding 综述",
+          link: "05-3d-coding-survey",
+        },
+        {
+          text: "06-潜藏知识综述",
+          link: "06-latent-knowledge-lfm",
+        },
+        {
+          text: "07-GPT-6.3 Astra 发布",
+          link: "07-gpt-6-3-astra",
+        },
+        {
+          text: "08-OpenAI 数学12连发",
+          link: "08-openai-math-preprints",
+        },
+        {
+          text: "09-AI 检索操纵警示",
+          link: "09-search-smuggling",
+        },
+        {
+          text: "10-头部厂商牵手昇腾",
+          link: "10-ascend-llm-cooperation",
+        },
+        {
+          text: "11-STOP CSAM 法案之争",
+          link: "11-stop-csam-act",
+        },
+        {
+          text: "12-Ledger 签名缺陷预警",
+          link: "12-ledger-signing-flaw",
+        },
+        {
+          text: "13-代币化存款原型",
+          link: "13-treasury-deposit-tokens",
+        },
+        {
+          text: "14-以太坊PQ签名实测",
+          link: "14-pq-quorum-gas-ethereum",
+        },
+        {
+          text: "15-比特币量子迁移论战",
+          link: "15-quantum-bitcoin-migration",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
