@@ -6705,6 +6705,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-15",
+      icon: "folder",
+      prefix: "2026-12-15/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-今日导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-Antigravity 日志放大",
+          link: "01-antigravity-cli-287gb-logs",
+        },
+        {
+          text: "02-Grad 开源后训练栈",
+          link: "02-grad-post-training-stack",
+        },
+        {
+          text: "03-Sleepytoken 闲时额度",
+          link: "03-sleepytoken-leftover-tokens",
+        },
+        {
+          text: "04-智能模型路由省钱",
+          link: "04-intelligent-model-router",
+        },
+        {
+          text: "05-LingSante 医疗模型",
+          link: "05-lingsante-3-1-flash-medical-moe",
+        },
+        {
+          text: "06-CoWISE 世界模型",
+          link: "06-cowise-agent-world-models",
+        },
+        {
+          text: "07-DeepSeek V4.1 Flash",
+          link: "07-deepseek-v4-1-flash-1214",
+        },
+        {
+          text: "08-Gemini Agent 推送",
+          link: "08-gemini-agent-rollout",
+        },
+        {
+          text: "09-AI Hulud 代理攻击",
+          link: "09-ai-hulud-malicious-campaign",
+        },
+        {
+          text: "10-中央经工会议 AI",
+          link: "10-china-cewc-ai-policy",
+        },
+        {
+          text: "11-OCC 稳定币发牌",
+          link: "11-occ-stablecoin-license-window",
+        },
+        {
+          text: "12-A7 百亿 USDT",
+          link: "12-a7-10b-usdt-russia-imports",
+        },
+        {
+          text: "13-Depositnet 存款链",
+          link: "13-depositnet-tokenized-deposits-l1",
+        },
+        {
+          text: "14-Spendgate 代理限额",
+          link: "14-spendgate-agent-spend-limits",
+        },
+        {
+          text: "15-Vitalik 撤销窗口",
+          link: "15-vitalik-reversal-window",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
