@@ -6777,6 +6777,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-16",
+      icon: "folder",
+      prefix: "2026-12-16/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-今日导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-Perplexity 浏览器API",
+          link: "01-perplexity-browser-agent-api",
+        },
+        {
+          text: "02-LLM 显存计算器",
+          link: "02-llm-memory-calculator",
+        },
+        {
+          text: "03-freefall 语音代理",
+          link: "03-freefall-skydive-alternative",
+        },
+        {
+          text: "04-ontology 本体引擎",
+          link: "04-ontology-anything",
+        },
+        {
+          text: "05-HarnessKG 超图记忆",
+          link: "05-harnesskg-hypergraph-memory",
+        },
+        {
+          text: "06-MIT 验证AI证明",
+          link: "06-mit-claude-lean-verification",
+        },
+        {
+          text: "07-Gemini Decision 2",
+          link: "07-gemini-decision-2",
+        },
+        {
+          text: "08-OpenAI 监管提案",
+          link: "08-openai-federal-ai-agency",
+        },
+        {
+          text: "09-CVS 健康数据AI",
+          link: "09-cvs-health-data-ai",
+        },
+        {
+          text: "10-筑芯 建筑大模型",
+          link: "10-seu-zhuxin-architecture-llm",
+        },
+        {
+          text: "11-英国数字资产调查",
+          link: "11-uk-digital-asset-inquiry",
+        },
+        {
+          text: "12-加密安全年报",
+          link: "12-certik-2026-hack-losses",
+        },
+        {
+          text: "13-btcreover增强版",
+          link: "13-btcrecover-enhanced",
+        },
+        {
+          text: "14-BTC迁移工具包",
+          link: "14-btc-migration-kit",
+        },
+        {
+          text: "15-SHRINCS路线激辩",
+          link: "15-shrincs-belshe-warning",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
