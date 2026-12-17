@@ -6849,6 +6849,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-17",
+      icon: "folder",
+      prefix: "2026-12-17/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-12-17 今日导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-openpilot 1.0 里程碑",
+          link: "01-openpilot-1.0",
+        },
+        {
+          text: "02-LLM 无损压缩提速",
+          link: "02-llm-lossless-compression",
+        },
+        {
+          text: "03-freefall 语音屏幕agent",
+          link: "03-freefall-voice-screen-agent",
+        },
+        {
+          text: "04-AI-IAM agent身份治理",
+          link: "04-ai-iam-agent-governance",
+        },
+        {
+          text: "05-360°-JEPA 潜空间预测",
+          link: "05-360-jepa-latent-prediction",
+        },
+        {
+          text: "06-CertMem agent记忆",
+          link: "06-certmem-agent-memory",
+        },
+        {
+          text: "07-Gemini Titanium 发布",
+          link: "07-gemini-titanium-cyber",
+        },
+        {
+          text: "08-四州起诉AI公司",
+          link: "08-states-sue-ai-labs",
+        },
+        {
+          text: "09-放射AI评测翻车",
+          link: "09-radiology-ai-benchmark-failure",
+        },
+        {
+          text: "10-DeepSeek Flash 基准登顶",
+          link: "10-deepseek-v4-flash",
+        },
+        {
+          text: "11-SEC 借贷池澄清",
+          link: "11-sec-defi-lending-clarity",
+        },
+        {
+          text: "12-DAT 财库分化",
+          link: "12-dat-treasury-divergence",
+        },
+        {
+          text: "13-朝鲜黑客83%盗窃",
+          link: "13-north-korea-crypto-theft",
+        },
+        {
+          text: "14-ECDLP 预印本争议",
+          link: "14-ecdlp-l-half-time",
+        },
+        {
+          text: "15-ai-trading-desk 交易台",
+          link: "15-ai-trading-desk",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
