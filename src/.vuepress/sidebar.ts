@@ -6921,6 +6921,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-19",
+      icon: "folder",
+      prefix: "2026-12-19/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-导读 2026-12-19",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-opencode 告别 Electron",
+          link: "01-opencode-native-rune",
+        },
+        {
+          text: "02-3090 单卡跑 95B",
+          link: "02-chonk-cpp-mistral-nano-3090",
+        },
+        {
+          text: "03-DeskDive 桌面 AI 助手",
+          link: "03-deskdive-rust-skydive-alt",
+        },
+        {
+          text: "04-fcode Rust 智能体框架",
+          link: "04-fcode-rust-agent-harness",
+        },
+        {
+          text: "05-AASIST4 语音深伪检测",
+          link: "05-aasist4-deepfake-detection",
+        },
+        {
+          text: "06-ARC-AGI-3D 基准",
+          link: "06-arc-agi-3d-benchmark",
+        },
+        {
+          text: "07-Mistral 5 发布",
+          link: "07-mistral-5-release",
+        },
+        {
+          text: "08-Gemini Helium 上线",
+          link: "08-gemini-helium",
+        },
+        {
+          text: "09-AI 基准的谎言",
+          link: "09-ai-benchmarks-lies",
+        },
+        {
+          text: "10-DeepSeek V4.1 Flash",
+          link: "10-deepseek-v4-1-flash",
+        },
+        {
+          text: "11-SEC 借贷池澄清",
+          link: "11-sec-defi-lending-noaction",
+        },
+        {
+          text: "12-股票代币化获批",
+          link: "12-tokenized-stocks-sec-noaction",
+        },
+        {
+          text: "13-银行稳定币认购基金",
+          link: "13-usbank-stablecoin-tokenized-fund",
+        },
+        {
+          text: "14-加密失窃创新高",
+          link: "14-crypto-thefts-record",
+        },
+        {
+          text: "15-Waystone 抗量子方案",
+          link: "15-bitcoin-waystone-quantum",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
