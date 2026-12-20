@@ -6993,6 +6993,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-20",
+      icon: "folder",
+      prefix: "2026-12-20/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-2026-12-20 导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-Anthropic Rattle 语言",
+          link: "01-rattle-language",
+        },
+        {
+          text: "02-Google Agent 省 Token 工具",
+          link: "02-google-code-graph-token-savings",
+        },
+        {
+          text: "03-bob：Agent 的 3D 库",
+          link: "03-bob-3d-for-agents",
+        },
+        {
+          text: "04-开源版 Skydive",
+          link: "04-divemakeup-open-skydive",
+        },
+        {
+          text: "05-FEAL 智能体实验室考试",
+          link: "05-feal-agentic-lab-exam",
+        },
+        {
+          text: "06-SceneCompiler 省Token推理",
+          link: "06-scenecompiler-token-efficient-spatial",
+        },
+        {
+          text: "07-Meta Muse Glimmer 1.5",
+          link: "07-meta-muse-glimmer-1-5",
+        },
+        {
+          text: "08-OpenAI GPT-Live-1.2",
+          link: "08-openai-gpt-live-1-2",
+        },
+        {
+          text: "09-Anthropic 安全限制扩容",
+          link: "09-anthropic-research-safeguards",
+        },
+        {
+          text: "10-世界AI合作组织落地",
+          link: "10-waico-shanghai",
+        },
+        {
+          text: "11-Tether 储备亏损争议",
+          link: "11-tether-usdt-reserve-concerns",
+        },
+        {
+          text: "12-Robinhood×Grok 全自动交易",
+          link: "12-robinhood-grok-auto-trading",
+        },
+        {
+          text: "13-Shielded CSV 上主网",
+          link: "13-shielded-csv-bitcoin-mainnet",
+        },
+        {
+          text: "14-Hylo 审计事故复盘",
+          link: "14-hylo-audit-postmortem",
+        },
+        {
+          text: "15-SolOS 加密加固系统",
+          link: "15-solos-hardened-crypto-desktop",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
