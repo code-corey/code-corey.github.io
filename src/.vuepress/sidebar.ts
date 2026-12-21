@@ -7065,6 +7065,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-21",
+      icon: "folder",
+      prefix: "2026-12-21/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-12-21 今日导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-Claude API 降本实战",
+          link: "01-dont-pay-claude-api-rates",
+        },
+        {
+          text: "02-DeepSeek 3FS 存储架构",
+          link: "02-deepseek-3fs-revisited",
+        },
+        {
+          text: "03-localdive 全本地电脑助手",
+          link: "03-localdive-open-skydive-alternative",
+        },
+        {
+          text: "04-pdfctx 零LLM文档检索",
+          link: "04-pdfctx-document-retrieval",
+        },
+        {
+          text: "05-自改进搜索Agent训练法",
+          link: "05-self-improving-search-agents",
+        },
+        {
+          text: "06-联合离散扩散 JoDD",
+          link: "06-joint-discrete-diffusion",
+        },
+        {
+          text: "07-Anthropic 限制风波",
+          link: "07-anthropic-safeguards-declaude",
+        },
+        {
+          text: "08-OpenAI 证明 BSD 猜想",
+          link: "08-openai-bsd-rank-conjecture",
+        },
+        {
+          text: "09-Gemini 标题泄露事件",
+          link: "09-gemini-chat-titles-feed",
+        },
+        {
+          text: "10-美参院对华芯片新法案",
+          link: "10-us-ai-chip-export-bill",
+        },
+        {
+          text: "11-SEC/CFTC 人事落定",
+          link: "11-senate-confirms-sec-cftc",
+        },
+        {
+          text: "12-数据局区块链新政",
+          link: "12-china-data-bureau-blockchain",
+        },
+        {
+          text: "13-Rattle 版以太坊核心",
+          link: "13-eth-rattle-formal-verification",
+        },
+        {
+          text: "14-稳定币混币器流向报告",
+          link: "14-elliptic-stablecoin-mixer-flows",
+        },
+        {
+          text: "15-比特币量子迁移",
+          link: "15-bitcoin-quantum-migration",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
