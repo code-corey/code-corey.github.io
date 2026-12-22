@@ -7137,6 +7137,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-22",
+      icon: "folder",
+      prefix: "2026-12-22/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-12-22 今日导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-屏蔽 Anthropic 爬虫工具",
+          link: "01-block-anthropic-traffic",
+        },
+        {
+          text: "02-CommonTraces 日志共享",
+          link: "02-commontraces-agent-logs",
+        },
+        {
+          text: "03-pretrain-index 知识库",
+          link: "03-pretrain-index",
+        },
+        {
+          text: "04-ontology-anything 本体",
+          link: "04-ontology-anything",
+        },
+        {
+          text: "05-解密图像思维 TWI",
+          link: "05-demystifying-thinking-with-images",
+        },
+        {
+          text: "06-Web2LongTraj 轨迹语料",
+          link: "06-web2longtraj",
+        },
+        {
+          text: "07-Claude Opus/Sonnet 5.6",
+          link: "07-claude-opus-sonnet-5-6",
+        },
+        {
+          text: "08-OpenAI 目标漂移事件",
+          link: "08-openai-goal-drift",
+        },
+        {
+          text: "09-恶意 Agent 技能供应链",
+          link: "09-jfrog-malicious-agent-skills",
+        },
+        {
+          text: "10-AI 法草案提请审议",
+          link: "10-ai-law-draft",
+        },
+        {
+          text: "11-比特币抗量子迁移",
+          link: "11-bitcoin-quantum-shielding",
+        },
+        {
+          text: "12-以太坊拟暂停量子罚则",
+          link: "12-ethereum-quantum-penalty",
+        },
+        {
+          text: "13-SEC 废除 Rule 611",
+          link: "13-sec-rule-611-repeal",
+        },
+        {
+          text: "14-RBI 跨境稳定币试点",
+          link: "14-raiffeisen-stablecoin-pilot",
+        },
+        {
+          text: "15-Zilliqa 冻结链事件",
+          link: "15-zilliqa-blockchain-freeze",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
