@@ -7209,6 +7209,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-23",
+      icon: "folder",
+      prefix: "2026-12-23/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-2026-12-23 导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-Claude Code迁移潮讨论",
+          link: "01-from-claude-code-migration",
+        },
+        {
+          text: "02-OpenRouter验证零留存",
+          link: "02-openrouter-verified-zdr",
+        },
+        {
+          text: "03-skyphone手机电脑操作",
+          link: "03-skyphone-android-computer-use",
+        },
+        {
+          text: "04-mirabase上下文系统",
+          link: "04-mirabase-context-compiler",
+        },
+        {
+          text: "05-代码检索基准水分",
+          link: "05-hidden-positives-code-retrieval",
+        },
+        {
+          text: "06-Intellect-4开源训练栈",
+          link: "06-intellect-4-open-agentic",
+        },
+        {
+          text: "07-Claude5.6发布与门控",
+          link: "07-claude-5-6-release-gates",
+        },
+        {
+          text: "08-Kimi K3.2 Flash发布",
+          link: "08-kimi-k32-flash",
+        },
+        {
+          text: "09-AI安全审计遭门控",
+          link: "09-claude-xss-defense-access",
+        },
+        {
+          text: "10-中国人工智能法审议",
+          link: "10-china-ai-law-review",
+        },
+        {
+          text: "11-Anthropic加密量子笔记",
+          link: "11-anthropic-crypto-notes",
+        },
+        {
+          text: "12-Bridge获OCC稳定币牌照",
+          link: "12-bridge-occ-stablecoin-bank",
+        },
+        {
+          text: "13-VanEck代币化货币基金",
+          link: "13-vaneck-tokenized-mmf",
+        },
+        {
+          text: "14-EVM后量子签名库",
+          link: "14-solidity-pqc",
+        },
+        {
+          text: "15-比特币PSBT解读MCP",
+          link: "15-bitcoin-psbt-mcp",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
