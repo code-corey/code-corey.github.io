@@ -7281,6 +7281,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-24",
+      icon: "folder",
+      prefix: "2026-12-24/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-今日导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-Rust常规代码击败CUDA",
+          link: "01-beating-cuda-with-rust",
+        },
+        {
+          text: "02-Agent沙箱：Firecracker对GVisor",
+          link: "02-agent-sandboxes-firecracker-gvisor",
+        },
+        {
+          text: "03-Inferrax：23GiB跑95B MoE",
+          link: "03-inferrax-apple-silicon-inference",
+        },
+        {
+          text: "04-Chotu-TTS：1MB流式TTS",
+          link: "04-chotu-tts-edge-tts",
+        },
+        {
+          text: "05-Nested-MoE一套权重多档部署",
+          link: "05-nested-moe-paper",
+        },
+        {
+          text: "06-Agent蜂群协作大规模实证",
+          link: "06-decentralized-agent-swarms-paper",
+        },
+        {
+          text: "07-Claude Opus 5.6发布信任风波",
+          link: "07-claude-opus-5-6-release",
+        },
+        {
+          text: "08-Mistral Discovery发布",
+          link: "08-mistral-discovery-scientists",
+        },
+        {
+          text: "09-METR审计智能体管控缺口",
+          link: "09-metr-anthropic-agent-audit",
+        },
+        {
+          text: "10-GLM-5.4权重开源",
+          link: "10-glm-5-4-weights",
+        },
+        {
+          text: "11-Claude量子研究撬动币价",
+          link: "11-claude-quantum-bitcoin",
+        },
+        {
+          text: "12-以太坊后量子路线图",
+          link: "12-ethereum-post-quantum-plan",
+        },
+        {
+          text: "13-美财政部稳定币安全港",
+          link: "13-us-stablecoin-safe-harbor",
+        },
+        {
+          text: "14-阿联酋王室撤资Trump币项目",
+          link: "14-uae-pulls-out-trump-crypto",
+        },
+        {
+          text: "15-grove链上存证AI工具",
+          link: "15-grove-onchain-ai-receipts",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
