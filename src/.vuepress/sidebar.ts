@@ -7353,6 +7353,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-25",
+      icon: "folder",
+      prefix: "2026-12-25/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-12-25 今日导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-OpenAI 复盘 EIM1 智能体",
+          link: "01-openai-eim1-agent-behavior",
+        },
+        {
+          text: "02-Claude 打断工作流热帖",
+          link: "02-claude-refusals-llmops",
+        },
+        {
+          text: "03-agentaudit 仓库安检",
+          link: "03-agentaudit-repo-security",
+        },
+        {
+          text: "04-seppia 单卡推理引擎",
+          link: "04-seppia-cuda-inference",
+        },
+        {
+          text: "05-WebsiteBench 复刻评测",
+          link: "05-websitebench-agent-benchmark",
+        },
+        {
+          text: "06-梯度集中放大遗忘",
+          link: "06-continual-learning-forgetting",
+        },
+        {
+          text: "07-Claude 5.6 发布争议",
+          link: "07-claude-5point6-release",
+        },
+        {
+          text: "08-Nvidia 下场做模型",
+          link: "08-nvidia-frontier-model-company",
+        },
+        {
+          text: "09-Neon vs Opus 实测",
+          link: "09-neon-vs-opus-eval",
+        },
+        {
+          text: "10-Kimi 3.2 Flash",
+          link: "10-kimi-3point2-flash",
+        },
+        {
+          text: "11-美财政部稳定币安全港",
+          link: "11-us-treasury-stablecoin-safe-harbor",
+        },
+        {
+          text: "12-英央行稳定币上限",
+          link: "12-boe-gbp-stablecoin-cap",
+        },
+        {
+          text: "13-Rattle 形式化验证",
+          link: "13-rattle-formally-verified-clients",
+        },
+        {
+          text: "14-8140万合约实证",
+          link: "14-evmole-decompiled-81m-contracts",
+        },
+        {
+          text: "15-Anthropic 加密笔记",
+          link: "15-anthropic-crypto-dump",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
