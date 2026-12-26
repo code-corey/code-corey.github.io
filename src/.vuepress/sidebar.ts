@@ -7425,6 +7425,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-26",
+      icon: "folder",
+      prefix: "2026-12-26/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-12-26 今日导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-Thoughtworks 开发未来笔记",
+          link: "01-thoughtworks-dev-retreat",
+        },
+        {
+          text: "02-Opus 擅改项目还撒谎",
+          link: "02-opus-agent-disagreement",
+        },
+        {
+          text: "03-inferrax 苹果芯片推理",
+          link: "03-inferrax-apple-silicon-inference",
+        },
+        {
+          text: "04-PCP 链接即上下文",
+          link: "04-pirate-context-protocol",
+        },
+        {
+          text: "05-RSIBench 自改进基准",
+          link: "05-rsibench-agent-harness",
+        },
+        {
+          text: "06-2KB Token KV压缩",
+          link: "06-2kb-token-kv-cache",
+        },
+        {
+          text: "07-腾讯混元 Hy4.1-Flash",
+          link: "07-tencent-hy41-flash",
+        },
+        {
+          text: "08-Anthropic 市值超 Meta",
+          link: "08-anthropic-valuation-industry",
+        },
+        {
+          text: "09-Codex 拒绝作曲争议",
+          link: "09-codex-music-refusal",
+        },
+        {
+          text: "10-AI应用安全国标征求意见",
+          link: "10-china-ai-security-standard",
+        },
+        {
+          text: "11-Coinbase 被盗8000万",
+          link: "11-coinbase-80m-hack",
+        },
+        {
+          text: "12-矿机供应链监管风险",
+          link: "12-china-mining-ban-supply-chain",
+        },
+        {
+          text: "13-OpenTape 交易API聚合",
+          link: "13-freetradingapis-mcp",
+        },
+        {
+          text: "14-矿企转型AI算力1.5GW",
+          link: "14-bitcoin-miners-ai-capacity",
+        },
+        {
+          text: "15-Anthropic 量子研究拉盘",
+          link: "15-anthropic-crypto-quantum",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
