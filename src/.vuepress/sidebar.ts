@@ -7497,6 +7497,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-27",
+      icon: "folder",
+      prefix: "2026-12-27/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-导读 2026-12-27",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-谷歌 ADK+MCP 供应链实践",
+          link: "01-google-adk-mcp-supply-chain",
+        },
+        {
+          text: "02-编码 Agent 只需 Bash？",
+          link: "02-bash-only-coding-agent",
+        },
+        {
+          text: "03-t3os 智能 Agent OS",
+          link: "03-t3os-agent-os",
+        },
+        {
+          text: "04-OpenUltron 语音助手",
+          link: "04-openultron-voice-ai",
+        },
+        {
+          text: "05-3DGameAgentBench 评测",
+          link: "05-3dgameagentbench",
+        },
+        {
+          text: "06-RSI-Galaxy Harness",
+          link: "06-rsi-galaxy-harness",
+        },
+        {
+          text: "07-开源模型追赶 11 个月",
+          link: "07-laptop-open-models-gap",
+        },
+        {
+          text: "08-Mistral NemoChonk 预览",
+          link: "08-mistral-nemochonk-preview",
+        },
+        {
+          text: "09-Opus 5.6 交叉验证",
+          link: "09-opus-5-6-cross-check",
+        },
+        {
+          text: "10-字节大模型全员会",
+          link: "10-bytedance-llm-team-allhands",
+        },
+        {
+          text: "11-币安 63 亿美元黑客案",
+          link: "11-binance-6b-hack-wsj",
+        },
+        {
+          text: "12-USDC Solana 份额腰斩",
+          link: "12-usdc-solana-share-drop",
+        },
+        {
+          text: "13-亚洲稳定币监管年",
+          link: "13-asia-stablecoin-regulation",
+        },
+        {
+          text: "14-PRO-RSZ R值扫描器",
+          link: "14-pro-rsz-rvalue-scanner",
+        },
+        {
+          text: "15-比特币后量子签名提案",
+          link: "15-bitcoin-pq-signature-switch",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
