@@ -7569,6 +7569,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-28",
+      icon: "folder",
+      prefix: "2026-12-28/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-今日导读 2026-12-28",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-GPU JSON 解析算法",
+          link: "01-gpu-json-parsing",
+        },
+        {
+          text: "02-WorldFlow 表示空间文生视频",
+          link: "02-worldflow-representation-space-video",
+        },
+        {
+          text: "03-blood-browser 无头浏览器",
+          link: "03-blood-browser",
+        },
+        {
+          text: "04-video-to-markdown 工具",
+          link: "04-video-to-markdown",
+        },
+        {
+          text: "05-PixRenderer 免VAE流式渲染",
+          link: "05-pixrenderer-vae-free-rendering",
+        },
+        {
+          text: "06-Agent 交接的状态压缩研究",
+          link: "06-llm-agent-handoffs",
+        },
+        {
+          text: "07-Gemini 密码分析防护栏",
+          link: "07-gemini-cryptanalysis-safeguards",
+        },
+        {
+          text: "08-OpenAI AI 证明 BSD 猜想",
+          link: "08-openai-bsd-conjecture",
+        },
+        {
+          text: "09-LLM 医疗建议顺从性风险",
+          link: "09-llm-medical-advice-resistance",
+        },
+        {
+          text: "10-DeepSeek 布局具身智能",
+          link: "10-deepseek-embodied-ai",
+        },
+        {
+          text: "11-BIS 稳定币宏观研究",
+          link: "11-bis-stablecoin-macro",
+        },
+        {
+          text: "12-Coinbase 8600万美元失窃",
+          link: "12-coinbase-hack-86m",
+        },
+        {
+          text: "13-fliplab 去中心化推理市场",
+          link: "13-fliplab-decentralized-inference",
+        },
+        {
+          text: "14-LP vs 持有实证研究",
+          link: "14-dex-lp-research",
+        },
+        {
+          text: "15-以太坊抗量子隐身账户",
+          link: "15-eth-pq-stealth-accounts",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
