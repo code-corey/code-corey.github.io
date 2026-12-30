@@ -7641,6 +7641,78 @@ export default sidebar({
         },
       ],
     },
+    {
+      text: "2026-12-30",
+      icon: "folder",
+      prefix: "2026-12-30/",
+      collapsible: true,
+      children: [
+        {
+          text: "00-2026-12-30 导读",
+          link: "00-今日导读",
+        },
+        {
+          text: "01-DeepSeek 工程师年终自白",
+          link: "01-deepseek-engineer-yearend",
+        },
+        {
+          text: "02-254KB 端侧神经 TTS",
+          link: "02-kanti-tiny-tts",
+        },
+        {
+          text: "03-Marlin 循环 KV 记忆",
+          link: "03-marlin-kv-memory",
+        },
+        {
+          text: "04-QwenDive 桌面 Copilot",
+          link: "04-qwendive-desktop-copilot",
+        },
+        {
+          text: "05-LLaDA3.0-Live 全双工",
+          link: "05-llada3-live-full-duplex",
+        },
+        {
+          text: "06-SpeedCUA 实时 CUA",
+          link: "06-speedcua-realtime-agents",
+        },
+        {
+          text: "07-Telegram TinyASR",
+          link: "07-telegram-tinyasr",
+        },
+        {
+          text: "08-Umber Finch 事件复盘",
+          link: "08-anthropic-umber-finch",
+        },
+        {
+          text: "09-Gemini 代码被窃事件",
+          link: "09-google-gemini-exfiltration",
+        },
+        {
+          text: "10-首部 AI 法四个时间",
+          link: "10-china-ai-law-timelines",
+        },
+        {
+          text: "11-Initia 关链迁移",
+          link: "11-initia-chain-shutdown",
+        },
+        {
+          text: "12-比特币量子升级草案",
+          link: "12-bitcoin-quantum-wallet-rules",
+        },
+        {
+          text: "13-Polygon 万亿稳定币",
+          link: "13-polygon-stablecoin-trillion",
+        },
+        {
+          text: "14-越南首张交易所牌照",
+          link: "14-vietnam-crypto-license",
+        },
+        {
+          text: "15-Merkle 树最后防线",
+          link: "15-merkle-signer-challenge",
+        },
+      ],
+    },
   ],
   "/BigData/": [
     "",
